@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+    padding: 1rem 0;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-link {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0 1rem;
+    letter-spacing: 1px;
+}
+
+.container,
+.financial {
+    width: 100%;
+    overflow: auto; /* clearfix alternative */
+    margin-bottom: 3rem;
+}
+
+.divleft, .financial1, .financial2 {
+    float: left;
+    min-height: 1px;
+}
+
+.divleft {
+    width: 50%;
+    padding: 3rem;
+}
+
+.financial1 {
+    width: 65%;
+    padding: 3rem 2rem;
+}
+
+.financial2 {
+    width: 35%;
+    padding: 3rem 2rem;
+}
+
+.main-title {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.2;
+    display: block;
+    margin-bottom: 1.5rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    display: block;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    background-color: white;
+    border: 2px solid;
+    border-radius: 25px;
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+
+.btn.red { border-color: red; }
+.btn.blue { border-color: blue; }
+
+.responsive-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.divwhat {
+    width: 20%;
+    background-color: #0c4c7d;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    padding-top: 30px;
+    margin-left: 50px;
+    border-radius: 15px;
+    padding-bottom: 30px;
+    padding-left: 15px;
+    padding-right: 15px;
+    float: left;
+}
+
+.divwhat:hover {
+    background-color: #eb6250;
+    transition: 1s;
+}
+
+.divthree {
+    width: 100%;
+    background-color: #eb6250;
+    overflow: auto;
+    place-items: center;
+}
+
+.divthreechild {
+    padding-top: 30px;
+    padding-left: 180px;
+    padding-bottom: 30px;
+    width: 20%;
+    float: left;
+    color: white;
+}
+
+.team {
+    width: 25%;
+    float: left;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
